@@ -1,5 +1,21 @@
 # Histórico de Conversas
 
+## 2026-08-12
+
+- Retomada da análise de família de produtos. Pedido de faturamento 2025 por família usando
+  `simp_familia` (conforme a skill orientava) resultou em categorias grosseiras demais (parecidas
+  com "linha"). Eduardo identificou o problema.
+- Apuração: `simp_familia` é uma "família agrupada" (61 valores em 2025, funde várias famílias reais
+  sob o mesmo rótulo), não família. O campo correto é `familia`, filtrado pelos critérios de venda
+  da skill (91 valores limpos em 2025, ~28 mil sem filtro). Total geral não muda (R$ 221,4mi),
+  só a granularidade.
+- Skill `perfetto-parametros-de-venda` corrigida: "família" (sozinho) = `familia` filtrada;
+  `simp_familia` reservado para quando o pedido for por "família agrupada", termo definido pelo
+  Eduardo para uso futuro. Detalhes em
+  `clientes/perfetto/analises/evolucao-familias-produtos-2025-2026.md`.
+- Segue em aberto: confirmação no ERP da reclassificação de operação "VENDA" → "VENDA PRODUTO" na
+  matriz em 2026 (ver entrada de 2026-08-11).
+
 ## 2026-08-11
 
 - Instalação da skill `perfetto-parametros-de-venda` (`~/.claude/skills/perfetto-parametros-de-venda/SKILL.md`),

@@ -80,12 +80,37 @@ virar uma nova ressalva na skill, uma vez confirmado.
 > embalagem / imobilizado / matéria-prima / serviços · Período: jan–jul 2025 vs jan–jul 2026 por
 > `dt_emissao` · Valor: `valor_liq` · Extração: 11/08/2026
 
+## Família de produto: `simp_familia` vs `familia` (corrigido 12/08/2026)
+
+Ao pedir o faturamento de 2025 por família, a skill (na sua versão original) indicava
+`simp_familia`. O resultado tinha só 50-61 famílias, com nomes que pareciam categorias de linha
+("LPC VARIATTA", "IMPULSO COPO") — Eduardo desconfiou que era o campo `linha` no lugar de família.
+
+Apuração:
+
+- `linha` tem só **4 valores** no total — é linha de produto, categoria bem mais alta.
+- `simp_familia` (61 valores em 2025) é uma **categoria mais grosseira que família real** — funde
+  várias famílias sob o mesmo rótulo. Ex.: `simp_familia = 'LPC VARIATTA'` junta as famílias
+  POTE - VARIATTA, POTE 1,8 NOS DOIS - CREME MEL, POTE 1,8L CARREFOUR, DOUBLE 1,8 SAMS, POTE 1,8 -
+  MAXI GOURMET e POTE 1,8L LOPES.
+- `familia`, que a skill original mandava evitar por ter "41 mil valores distintos", só é ruidosa
+  **sem filtro** (confirmado: 27.998 valores distintos na tabela toda, sem filtro nenhum — lixo de
+  operações não-venda acumulado desde 2011). Filtrada pelos critérios de venda desta skill
+  (operação, cliente, situação da nota), cai para **91 valores limpos** em 2025, e reproduz os
+  nomes históricos de família (POTE - VARIATTA, POTE 2 LITROS, MULTIPACK FAZENDO FESTA...) —
+  praticamente idêntica à granularidade usada no artifact original (`desc_produto_familia`, 91-92
+  valores).
+- O total geral não muda (R$ 221.408.304,86 em 2025, bate com a calibragem) — só a granularidade
+  da quebra por família.
+
+**Correção aplicada na skill:** "família" sozinho = `familia` filtrada pelos critérios de venda.
+`simp_familia` passa a ser chamado de **"família agrupada"** — só deve ser usado quando pedido
+explicitamente por esse nome.
+
 ## Próximos passos
 
-1. **Eduardo vai confirmar no sistema (ERP) amanhã** se `"VENDA PRODUTO"` é de fato uma
-   reclassificação da mesma operação de venda da matriz (e não uma operação genuinamente nova/
-   diferente).
-2. Se confirmado, atualizar a skill `perfetto-parametros-de-venda` com essa ressalva (mudança de
-   texto de operação ao longo do tempo dentro da mesma empresa).
-3. Regenerar a tabela completa por `simp_familia` (equivalente às 90+ famílias do artifact
-   original) com os parâmetros corrigidos, uma vez validada a causa raiz.
+1. **Eduardo vai confirmar no sistema (ERP)** se `"VENDA PRODUTO"` é de fato uma reclassificação da
+   mesma operação de venda da matriz (e não uma operação genuinamente nova/diferente) — item ainda
+   em aberto.
+2. Regenerar a tabela completa por `familia` (jan-jul 2025 vs jan-jul 2026) com os parâmetros
+   corrigidos, uma vez validada a causa raiz do item 1.

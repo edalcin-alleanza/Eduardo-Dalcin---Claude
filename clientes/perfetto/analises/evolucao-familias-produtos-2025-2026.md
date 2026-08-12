@@ -1,7 +1,7 @@
 # Evolução de vendas por família de produtos — 2025 vs 2026
 
-Status: **em aberto** — Eduardo vai checar os números direto no sistema (ERP) para confirmar
-a hipótese de reclassificação de operação antes de fechar a conclusão.
+Status: **fechada** — reclassificação "VENDA" → "VENDA PRODUTO" confirmada por Eduardo em
+2026-08-12. Números por família e por marca consolidados abaixo.
 
 ## Contexto
 
@@ -65,8 +65,11 @@ ano 2026, criando uma queda artificial. Somando as duas descrições na matriz:
 
 Isso é uma variação do alerta que a skill já documenta sobre `flg_venda_sistema` (cada empresa do
 Eficaz usa `operacao_id`/texto próprios para a mesma operação) — mas aqui é a **mesma empresa
-mudando o texto de operação ao longo do tempo**, não uma diferença entre empresas. Candidato a
-virar uma nova ressalva na skill, uma vez confirmado.
+mudando o texto de operação ao longo do tempo**, não uma diferença entre empresas.
+
+**Confirmado por Eduardo em 2026-08-12:** "VENDA PRODUTO" também é venda. O filtro canônico da
+skill (`tipo_operacao IN ('V','B')`, sem exigir texto exato) já capturava isso corretamente desde
+o início — os números da seção seguinte não precisaram de ajuste.
 
 ## Números corrigidos (jan–jul, grupo completo, parâmetros da skill)
 
@@ -107,10 +110,43 @@ Apuração:
 `simp_familia` passa a ser chamado de **"família agrupada"** — só deve ser usado quando pedido
 explicitamente por esse nome.
 
+## Relatório final por família — jan-jul 2025 vs jan-jul 2026
+
+Regenerado com os parâmetros corrigidos (`familia`, `tipo_operacao IN ('V','B')` incluindo "VENDA
+PRODUTO"), excluindo a pedido de Eduardo 5 famílias fora do escopo de mix de produto (Mousse La
+Mus, Bolinho Ana Maria — 2 registros —, Leite de Coco, Coco Ralado Médio, Polidextrose):
+
+| | 2025 | 2026 | Var. |
+|---|---:|---:|---:|
+| Unidades | 6.940.735 | 6.716.389 | -3,2% |
+| Faturamento | R$ 115.854.899,60 | R$ 118.462.597,16 | **+2,3%** |
+| Famílias no período | 77 | 88 | 15 novas, 4 descontinuadas |
+
+## Quebra por marca — Perfetto vs Creme Mel
+
+Adicionada coluna `marca` ao levantamento (96 combinações família × marca; só duas famílias
+aparecem em mais de uma marca — MULTIPACK FAZENDO FESTA em Perfetto/Public/Enxuto, POTE - VARIATTA
+em Perfetto/Enxuto — nenhuma mistura Perfetto com Creme Mel).
+
+| Marca | 2025 | 2026 | Var. |
+|---|---:|---:|---:|
+| Perfetto | R$ 88,26 mi | R$ 88,19 mi | -0,1% |
+| Creme Mel | R$ 24,99 mi | R$ 27,48 mi | **+9,9%** |
+
+**Achado:** o crescimento do grupo (+2,3%) vem quase todo de Creme Mel — a marca Perfetto ficou
+estável enquanto Creme Mel acelerou. Vale investigar se é expansão de distribuição, mudança de mix
+do cliente, ou pressão de preço/promoção diferente entre as duas marcas.
+
+Artifact publicado (tabela completa filtrável por marca + ranking gráfico top 20 famílias
+Perfetto/Creme Mel): `https://claude.ai/code/artifact/67b61c2a-4e17-4162-bad7-e317cf9b669f`.
+
+> Empresa: grupo (13) · Operação: saída, `tipo_operacao IN ('V','B')` (inclui "VENDA PRODUTO"),
+> excl. ativo imobilizado/embalagens · Cliente: tipo normal · Família: `familia` filtrada, excl.
+> Mousse La Mus / Bolinho Ana Maria (2 registros) / Leite de Coco / Coco Ralado Médio / Polidextrose
+> · Marca: `marca` · Período: jan–jul 2025 vs jan–jul 2026 por `dt_emissao` · Valor: `valor_liq` ·
+> Extração: 12/08/2026
+
 ## Próximos passos
 
-1. **Eduardo vai confirmar no sistema (ERP)** se `"VENDA PRODUTO"` é de fato uma reclassificação da
-   mesma operação de venda da matriz (e não uma operação genuinamente nova/diferente) — item ainda
-   em aberto.
-2. Regenerar a tabela completa por `familia` (jan-jul 2025 vs jan-jul 2026) com os parâmetros
-   corrigidos, uma vez validada a causa raiz do item 1.
+Nenhum item em aberto nesta análise no momento. Possível linha futura: investigar a causa do
+crescimento de Creme Mel vs estagnação de Perfetto (seção acima).

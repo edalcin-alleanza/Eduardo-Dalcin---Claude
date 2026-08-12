@@ -13,6 +13,15 @@
   `simp_familia` reservado para quando o pedido for por "família agrupada", termo definido pelo
   Eduardo para uso futuro. Detalhes em
   `clientes/perfetto/analises/evolucao-familias-produtos-2025-2026.md`.
+- Eduardo confirmou que "VENDA PRODUTO" é venda (fecha o item pendente de 08-11) — o filtro
+  canônico da skill já capturava isso corretamente.
+- Relatório final por família (jan-jul 2025 vs 2026), excluindo 5 itens fora de escopo a pedido do
+  Eduardo (Mousse La Mus, Bolinho Ana Maria ×2, Leite de Coco, Coco Ralado Médio, Polidextrose):
+  faturamento R$ 115,9mi → R$ 118,5mi (+2,3%).
+- Adicionada coluna `marca` ao levantamento e publicado artifact com ranking gráfico + tabela
+  filtrável (Perfetto vs Creme Mel): `https://claude.ai/code/artifact/67b61c2a-4e17-4162-bad7-e317cf9b669f`.
+  Achado: Creme Mel cresce +9,9% (R$ 25,0mi → R$ 27,5mi) enquanto Perfetto fica estável (-0,1%,
+  R$ 88,3mi → R$ 88,2mi) — o crescimento do grupo vem quase todo de Creme Mel.
 - Segue em aberto: confirmação no ERP da reclassificação de operação "VENDA" → "VENDA PRODUTO" na
   matriz em 2026 (ver entrada de 2026-08-11).
 

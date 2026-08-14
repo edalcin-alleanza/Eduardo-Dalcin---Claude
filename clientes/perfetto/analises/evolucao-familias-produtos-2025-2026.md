@@ -146,6 +146,37 @@ Perfetto/Creme Mel): `https://claude.ai/code/artifact/67b61c2a-4e17-4162-bad7-e3
 > · Marca: `marca` · Período: jan–jul 2025 vs jan–jul 2026 por `dt_emissao` · Valor: `valor_liq` ·
 > Extração: 12/08/2026
 
+## Curva de tendência — 6 famílias de maior variação
+
+A pedido de Eduardo, traçada uma curva de tendência mensal para as 6 famílias com maior variação
+absoluta de faturamento (jan-jul 2025 → jan-jul 2026): POTE - VARIATTA, POTE 2 LITROS, PICOLE
+SUBLIMEL FESTA MULTIPACK - CREME MEL, POTE 1,5 CREME MEL, MULTIPACK MILKATTO, COPETTO 400 ML.
+
+**Escolha de método:** sorvete é sazonal (alta jan-mar, baixa no meio do ano — já registrado na
+skill). Uma regressão linear direta sobre os 19 meses brutos (jan/2025-jul/2026) é distorcida pela
+fase do calendário: a janela abre em alta temporada e fecha em baixa, o que gera inclinação negativa
+artificial. Comparado contra a regressão direta, isso invertia o sinal de POTE 2 LITROS (regressão
+direta: -10,8%; L12M: **+9,7%**) e exagerava a queda de POTE - VARIATTA (regressão direta: -26,7%;
+L12M: **-7,6%**). Optamos por **soma móvel dos últimos 12 meses (L12M)** em cada mês — cada ponto
+soma exatamente um ano, então a curva não é afetada por qual mês abre ou fecha a janela.
+
+| Família | L12M jan/2025 | L12M jul/2026 | Variação |
+|---|---:|---:|---:|
+| PICOLE SUBLIMEL FESTA MULTIPACK - CREME MEL | R$ 1,22 mi | R$ 4,84 mi | **+297,6%** |
+| MULTIPACK MILKATTO | R$ 4,02 mi | R$ 6,42 mi | **+59,6%** |
+| POTE 2 LITROS | R$ 24,55 mi | R$ 26,93 mi | +9,7% |
+| POTE 1,5 CREME MEL | R$ 16,57 mi | R$ 17,72 mi | +7,0% |
+| POTE - VARIATTA | R$ 64,81 mi | R$ 59,89 mi | -7,6% |
+| COPETTO 400 ML | R$ 1,40 mi | R$ 0,57 mi | **-59,0%** |
+
+Artifact publicado (curva de tendência + faturamento mensal de referência + tabela completa):
+`https://claude.ai/code/artifact/c29d9168-8129-4753-9f40-d6ebe9ce4a7d`.
+
+> Empresa: grupo (13) · Operação: saída, `tipo_operacao IN ('V','B')` · Cliente: tipo normal ·
+> Família: `familia` filtrada · Métrica de tendência: soma móvel dos 12 meses anteriores a cada mês
+> (`valor_liq`) · Janela de dados: fev/2024 a jul/2026 (para calcular L12M desde jan/2025) ·
+> Extração: 12/08/2026
+
 ## Próximos passos
 
 Nenhum item em aberto nesta análise no momento. Possível linha futura: investigar a causa do

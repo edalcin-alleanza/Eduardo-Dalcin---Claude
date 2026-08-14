@@ -1,5 +1,17 @@
 # Histórico de Conversas
 
+## 2026-08-14
+
+- Curva de tendência mensal para as 6 famílias com maior variação de faturamento (jan-jul 25→26),
+  a partir da análise de família já fechada em 08-12. Testada regressão linear direta sobre os 19
+  meses brutos e descartada: distorcida pela sazonalidade do sorvete (janela abre em alta
+  temporada, fecha em baixa), invertendo o sinal de POTE 2 LITROS e exagerando a queda de POTE -
+  VARIATTA. Usada soma móvel de 12 meses (L12M) em vez disso — imune à fase do calendário.
+  Achados: PICOLE SUBLIMEL FESTA MULTIPACK-CREME MEL +297,6%, MULTIPACK MILKATTO +59,6%, POTE 2
+  LITROS +9,7%, POTE 1,5 CREME MEL +7,0%, POTE - VARIATTA -7,6%, COPETTO 400 ML -59,0% (praticamente
+  zerou). Artifact: `https://claude.ai/code/artifact/c29d9168-8129-4753-9f40-d6ebe9ce4a7d`. Detalhes
+  em `clientes/perfetto/analises/evolucao-familias-produtos-2025-2026.md`.
+
 ## 2026-08-12
 
 - Retomada da análise de família de produtos. Pedido de faturamento 2025 por família usando

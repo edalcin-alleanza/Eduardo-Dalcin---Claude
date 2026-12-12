@@ -5,3 +5,10 @@
 - Confirmação da conexão com o GitHub (usuário autenticado: `edalcin-alleanza`, repositório `edalcin-alleanza/eduardo-dalcin---claude`).
 - Criação da pasta `projetos/` para organizar os projetos.
 - Criação deste arquivo de histórico, que será atualizado a cada conversa.
+
+## 2026-12-11 / 2026-12-12
+
+- Avaliação do Google Ads: acesso a anúncios (sem conector de anúncios na sessão), prós e contras e meta de ROAS.
+- Cálculo da margem pelo Bling (amostra de 21 pedidos do site, últimos 90 dias): desconto médio ao cliente de 22%, custo do produto de 32,5% da receita líquida já com o desconto de 15% do fornecedor, margem bruta de cerca de 67% e ROAS de equilíbrio estimado entre 1,9 e 2,4. Sugestão de meta: mínimo 3, alvo 4 (não-marca).
+- Leitura do "Guia de imagens Performance Max": diferença entre banner (o Google monta) e foto de produto.
+- Geração das 10 imagens de produto do grupo de recursos PMax a partir das fotos still da Shoppub, em `projetos/google-ads-pmax/imagens-produto/` (horizontais 1–2, 7 e 8; quadradas 1–2, 5–6; verticais 3–4). Horizontais 1–2 e quadradas 5–6 são provisórias até a sessão de flatlay.

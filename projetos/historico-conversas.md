@@ -63,3 +63,9 @@
 - 3 novos logos quadrados (1200×1200): `logo_1x1_dourado.png` (recomendado), `logo_1x1_preto.png`, `logo_1x1_dourado-fundo-preto.png`. Total de quadrados = 5 (máximo do Google).
 - Mestre transparente `logo_vertical_dourado_transparente.png` numa subpasta "Arquivo de marca (não subir no Google)".
 - Drive: uploads conferidos por tamanho; LEIA-ME dos logos refeito (antigo foi para a lixeira).
+
+### Google x Meta: potencial de receita e risco de canibalização
+- Pedidos Shoppub 14/11–13/12 (165 válidos, R$ 43 mil, inclui Black Friday): Meta (utm ig/instagram/fb) R$ 24,5 mil (57%), sem origem R$ 12,9 mil (30%), e-mail/CRM R$ 5,1 mil (12%). Google pago: zero.
+- Meta: ~R$ 6.000/mês com impostos. ROAS pela utm ≈ 4,1 (teto: inclui Instagram orgânico e mês de BF). Receita total / verba total (MER) ≈ 7,2.
+- Estimativa Google PMax com R$ 1.500–3.000/mês: R$ 4,5–10 mil reportados, R$ 3–7 mil realmente novos (+7% a 17%). Aprendizado de 2–4 semanas; pouco efeito no Natal.
+- Riscos: Google levar crédito de vendas geradas pelo Meta (busca pela marca) e tirar verba do Meta. Recomendações: verba nova (não cortar Meta), excluir marca no PMax, utm do Google, avaliar pelo faturamento total/MER.

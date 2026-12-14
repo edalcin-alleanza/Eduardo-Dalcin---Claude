@@ -14,3 +14,8 @@
 - Geração das 10 imagens de produto do grupo de recursos PMax a partir das fotos still da Shoppub, em `projetos/google-ads-pmax/imagens-produto/` (horizontais 1–2, 7 e 8; quadradas 1–2, 5–6; verticais 3–4). Horizontais 1–2 e quadradas 5–6 são provisórias até a sessão de flatlay.
 - Criação da pasta "Google Ads PMax - Imagens de produto (gestor) - dez 2026" dentro de CRIATIVOS TRÁFEGO no Google Drive, com um LEIA-ME para o gestor. As imagens vão em `projetos/google-ads-pmax/pmax-imagens-produto.zip` para upload manual (o conector do Drive não comporta o envio das imagens).
 - Dois conjuntos extras de 10 imagens de produto, um por linha: `imagens-violacea/` e `imagens-mini-orquidea/` (fileiras de cores, trios da mesma cor, mix, hero, closes, grade de anéis e verticais), com prévias e zips. No Drive: subpastas "Linha Orquídea Violacea" e "Linha Mini Orquídeas" dentro da pasta do gestor, cada uma com seu LEIA-ME; o upload das imagens é manual.
+
+## 2026-12-14
+
+- Upload das 30 imagens PMax para o Google Drive (pasta do gestor em CRIATIVOS TRÁFEGO e subpastas das linhas), agora pelo conector do Drive.
+- Avaliação de novos produtos para anúncios com os pedidos da Shoppub dos últimos 30 dias (165 pedidos válidos, R$ 41,6 mil): conjuntos = 21% da receita e ticket de R$ 378 contra R$ 237; Violacea avulsa = 40%; linha Aro Fino/Gota com pedra = 6% com 81 peças em estoque; brincos esmaltados coloridos = 7%, mas pouco estoque. Recomendação: próximo conjunto de imagens para Conjuntos/Presentes (Natal) e depois Aro Fino.

@@ -41,3 +41,18 @@
 - Criadas 6 imagens em `google-ads-pmax/imagens-presente-natal/` (1,91:1, 1:1 e 4:5 de cada foto), só recorte. Prévia: `previa-imagens-presente-natal.jpg`.
 - Grupo Violacea: 3 slots de contexto trocados por presente/Natal (191_06, 11_03, 45_02); as 3 fotos de modelo retiradas ficaram em `imagens-violacea-contexto/reserva/` para voltar depois do Natal.
 - Observação: a fita e a caixa têm o nome da marca impresso; é texto do próprio produto (não sobreposto), em geral aceito pelo Google.
+
+### Google Ads PMax: contexto em todos os grupos + Drive
+- Aprovado ("pode"). Drive (pasta do gestor):
+  - Nova pasta "Presente e Natal (usar em todos os grupos)" com as 6 imagens + LEIA-ME.
+  - Pasta Violacea: +10 imagens de contexto (7 modelo + 3 presente) → 20 no total.
+  - Demais grupos: +4 fotos de modelo/cena cada (191_03, 191_04, 11_03, 11_04), recortadas de fotos do site, sem repetir foto entre grupos:
+    - Mini Orquídea: anel/bracelete candy pink, brinco azul claro, brinco perolado aqua, brinco turquesa nas mãos.
+    - Conjuntos: Violacea Champagne (estúdio), flatlay Violacea Fúcsia, Rosa Claro + colar rosa, Violacea Perolado.
+    - Aro Fino/Gota: bracelete e colar turmalina, colar pérola, anel gota turmalina (cena).
+    - Esferas e Pérolas: conjunto Maxi Pérolas, colar Maxi Esferas, colar esferas com pérola, brinco esfera.
+    - Esmaltados: beija-flor (modelo e cena), bracelete Astromélia Champagne, mini flor linhas pink.
+    - Geral (pasta principal): colar Maxi Esferas na pedra, mini borboleta, chapa amassada (modelo e cena).
+  - Cada grupo = 10 produto + 4 modelo + 6 presente = 20. LEIA-ME geral na pasta principal explica a montagem.
+- 30 uploads conferidos por tamanho. Prévias: `previa-imagens-*-contexto.jpg`.
+- Depois de 25/12: trocar as imagens natalinas (Violacea tem 3 de reserva).

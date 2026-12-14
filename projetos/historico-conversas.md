@@ -56,3 +56,10 @@
   - Cada grupo = 10 produto + 4 modelo + 6 presente = 20. LEIA-ME geral na pasta principal explica a montagem.
 - 30 uploads conferidos por tamanho. Prévias: `previa-imagens-*-contexto.jpg`.
 - Depois de 25/12: trocar as imagens natalinas (Violacea tem 3 de reserva).
+
+### Google Ads PMax: logos a partir do arquivo original da marca
+- Usuário enviou `aquarela_joytojoy-2.psd` (flores de alstroeméria em aquarela, recortadas) e `AF_MARCA_JOYTOJOY.psd`.
+- O AF_MARCA tem um objeto inteligente com a marca; o .ai dentro dele é só um link externo (não veio embutido), mas a renderização em alta (1268×2452, fundo transparente, dourado original) está no PSD e foi usada.
+- 3 novos logos quadrados (1200×1200): `logo_1x1_dourado.png` (recomendado), `logo_1x1_preto.png`, `logo_1x1_dourado-fundo-preto.png`. Total de quadrados = 5 (máximo do Google).
+- Mestre transparente `logo_vertical_dourado_transparente.png` numa subpasta "Arquivo de marca (não subir no Google)".
+- Drive: uploads conferidos por tamanho; LEIA-ME dos logos refeito (antigo foi para a lixeira).

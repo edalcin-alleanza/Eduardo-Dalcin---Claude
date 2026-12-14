@@ -35,3 +35,9 @@
   - 1,91:1 (1200×628): 191_03 a 191_06. 1:1 (1200×1200): 11_03, 11_04, 11_07, 11_08. 4:5 (960×1200): 45_01, 45_02.
 - Com as 10 de produto, o grupo Violacea tem as 20 imagens. Prévia: `previa-imagens-violacea-contexto.jpg`.
 - Aguardando aprovação antes de subir no Drive e repetir para os outros grupos.
+
+### Google Ads PMax: fotos de presente/Natal
+- Usuário enviou 2 fotos (caixa Joy to Joy com laço verde junto à árvore; anel + caixa) para usar como "presente".
+- Criadas 6 imagens em `google-ads-pmax/imagens-presente-natal/` (1,91:1, 1:1 e 4:5 de cada foto), só recorte. Prévia: `previa-imagens-presente-natal.jpg`.
+- Grupo Violacea: 3 slots de contexto trocados por presente/Natal (191_06, 11_03, 45_02); as 3 fotos de modelo retiradas ficaram em `imagens-violacea-contexto/reserva/` para voltar depois do Natal.
+- Observação: a fita e a caixa têm o nome da marca impresso; é texto do próprio produto (não sobreposto), em geral aceito pelo Google.

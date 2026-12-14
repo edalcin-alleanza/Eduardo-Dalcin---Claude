@@ -19,3 +19,5 @@
 
 - Upload das 30 imagens PMax para o Google Drive (pasta do gestor em CRIATIVOS TRÁFEGO e subpastas das linhas), agora pelo conector do Drive.
 - Avaliação de novos produtos para anúncios com os pedidos da Shoppub dos últimos 30 dias (165 pedidos válidos, R$ 41,6 mil): conjuntos = 21% da receita e ticket de R$ 378 contra R$ 237; Violacea avulsa = 40%; linha Aro Fino/Gota com pedra = 6% com 81 peças em estoque; brincos esmaltados coloridos = 7%, mas pouco estoque. Recomendação: próximo conjunto de imagens para Conjuntos/Presentes (Natal) e depois Aro Fino.
+- Estoque baixo deixa de ser critério de exclusão: a reposição vem depois se vender bem, e a PMax, se der certo, vira canal permanente.
+- Quatro novos conjuntos de 10 imagens de produto PMax: `imagens-conjuntos/` (kits, incluindo um flatlay real do kit 31947), `imagens-aro-fino-gota/`, `imagens-esferas-perolas/` e `imagens-esmaltados-coloridos/`, cada um com uma prévia. Upload das 40 imagens para as novas subpastas da pasta do gestor no Drive ("Conjuntos", "Linha Aro Fino e Gota com pedra", "Linha Esferas e Pérolas", "Brincos esmaltados coloridos"), cada uma com seu LEIA-ME.

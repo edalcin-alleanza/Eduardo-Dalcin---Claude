@@ -27,3 +27,11 @@
 - Anel Ajustável Gota Pedra Rosa Claro (16306307481): a still mostrava o anel aberto, com as pontas separadas. A faixa foi fechada com o encaixe real (trilhos e língua central) e a nova foto entrou como principal na Shoppub; a antiga foi para o fim da galeria, para ser apagada no painel. O anel não aparece em nenhuma imagem do PMax nem em kit.
 - Anel Gota Rosa Claro refeito: é o mesmo modelo do anel Aqua, então a still passou a ser a do Aqua já corrigida, com a pedra recolorida para o rosa da foto original (matiz, saturação e brilho casados). Ela entrou como principal; as duas versões anteriores ficaram no fim da galeria, para serem apagadas no painel.
 - Logos do Google Ads, feitos com os arquivos enviados: quadrados 1200x1200 (círculo com flores, o recomendado, e flores em quadro inteiro) e horizontais 1200x300 (preto, o recomendado, e dourado), em PNG com fundo branco. Estão em `google-ads-pmax/logos/` e no Drive, na subpasta "Logos" da pasta do gestor, com um LEIA-ME. As versões empilhadas sem flores eram pequenas demais; para tê-las é preciso o arquivo vetorial da designer.
+
+### Google Ads PMax: modelo de imagens de contexto (Violacea)
+- Pedido: "tente um modelo" para as fotos de contexto (lifestyle) a partir das fotos de modelo/cena que já estão no site.
+- Fonte: imagens não-principais dos 15 produtos Violacea (cat. 771) mais vendidos (pedidos Shoppub); 23 candidatas revisadas.
+- Criadas 10 imagens em `google-ads-pmax/imagens-violacea-contexto/` (só recorte e ampliação ≤1,25×, sem texto e sem logo):
+  - 1,91:1 (1200×628): 191_03 a 191_06. 1:1 (1200×1200): 11_03, 11_04, 11_07, 11_08. 4:5 (960×1200): 45_01, 45_02.
+- Com as 10 de produto, o grupo Violacea tem as 20 imagens. Prévia: `previa-imagens-violacea-contexto.jpg`.
+- Aguardando aprovação antes de subir no Drive e repetir para os outros grupos.

@@ -10,3 +10,5 @@
 
 - Criação da skill `bling-cadastro-produto` (`.claude/skills/bling-cadastro-produto/`): cadastro de peça nova no Bling com nome sugerido pela foto, preço sugerido pela curva preço × custo praticada (`sugerir_preco.py`), NCM 7113.20.00 por padrão, dimensões 7 × 17 × 21 cm, código sequencial e vínculo do fornecedor com o custo. Ajuste: foto não é cadastrada no Bling (só na Shoppub, por outra skill).
 - Primeiro uso da skill: cadastro no Bling de 3 peças da linha Medalha Cravejada (fornecedor Zador), SKUs 16306307507 (colar, R$ 199,90), 16306307508 (bracelete, R$ 169,90) e 16306307509 (brinco, R$ 189,90). Códigos das peças no fornecedor ficaram pendentes.
+- Fotos still (00) feitas a partir da foto em grupo (colar refeito com a corrente reta, estilo expositor) e fotos usando (01) salvas em `fotos/`.
+- Entrada de estoque de 1 unidade de cada peça (507, 508, 509) no depósito "Estoque geral Joy", a custo zero (peças ganhas).

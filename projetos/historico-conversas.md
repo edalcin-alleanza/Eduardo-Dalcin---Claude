@@ -12,3 +12,4 @@
 - Primeiro uso da skill: cadastro no Bling de 3 peças da linha Medalha Cravejada (fornecedor Zador), SKUs 16306307507 (colar, R$ 199,90), 16306307508 (bracelete, R$ 169,90) e 16306307509 (brinco, R$ 189,90). Códigos das peças no fornecedor ficaram pendentes.
 - Fotos still (00) feitas a partir da foto em grupo (colar refeito com a corrente reta, estilo expositor) e fotos usando (01) salvas em `fotos/`.
 - Entrada de estoque de 1 unidade de cada peça (507, 508, 509) no depósito "Estoque geral Joy", a custo zero (peças ganhas).
+- Só o colar (507) chegou à Shoppub pela integração; bracelete (508) e brinco (509), criados em paralelo no Bling, não chegaram. Foram criados direto na Shoppub com o mesmo SKU (IDs 43200 e 43201). Skill do Bling ajustada: criar um produto por vez e conferir a chegada na Shoppub.

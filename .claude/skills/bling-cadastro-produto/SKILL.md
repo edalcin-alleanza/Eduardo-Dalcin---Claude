@@ -102,7 +102,7 @@ Mostre: custo, preço sugerido, markup resultante, faixa e as referências. **O 
      "tributacao": { "ncm": "7113.20.00", "origem": 0 }
    }
    ```
-   Nunca envie `id`. Guarde o `id` retornado.
+   Nunca envie `id`. Guarde o `id` retornado. **Em lote, crie um produto de cada vez** (nunca em paralelo): em dez/2026, dois produtos criados no mesmo segundo não chegaram à Shoppub pela integração.
 6. **Fornecedor** – busque o contato pelo nome que o usuário deu (listagem de contatos com `pesquisa: "<nome>"`). Se houver mais de um ou nenhum, mostre as opções e pergunte; não crie contato sem o usuário pedir. Fornecedor já usado: **ZADOR OFICIAL - LTDA** (id 18522088744). Depois vincule com a ferramenta de criar produto fornecedor:
    ```json
    {
@@ -115,7 +115,8 @@ Mostre: custo, preço sugerido, markup resultante, faixa e as referências. **O 
    }
    ```
 7. **Conferir** – releia o produto pelo ID e confira nome, código, preço, NCM, dimensões, categoria e fornecedor/custo. Se algo divergir, avise (não há ferramenta de edição completa; para ajustes pontuais use a de atualização parcial de produto).
-8. **Resumo** – tabela por peça: ID, código (SKU), nome, preço, custo, markup, fornecedor, NCM. Lembre que:
+8. **Shoppub** – confira se cada SKU chegou à Shoppub (`GET https://www.joytojoy.com.br/api/v1/produtos/?sku=<código>`). Se algum não chegar em alguns minutos, crie lá com o **mesmo SKU do Bling** e os mesmos dados que a integração grava (`POST /api/v1/produtos/` com `sku`, `nome`, `tipo: 0`, `ativo: false`, `atributo_grupo: 169`, `preco_custo`, `peso: 119`, `altura: 7`, `largura: 17`, `comprimento: 21`, `ncm`, `estoque`) e confira com um GET que existe **um só** produto com aquele SKU. Preços e o resto do lançamento ficam para a skill shoppub-lancamento.
+9. **Resumo** – tabela por peça: ID, código (SKU), nome, preço, custo, markup, fornecedor, NCM. Lembre que:
    - o **estoque** entra pela compra/nota de entrada, não neste cadastro;
    - o próximo passo é o lançamento na loja (fotos, SEO, categorias, descrição) com a skill **shoppub-lancamento**, usando os SKUs criados.
 

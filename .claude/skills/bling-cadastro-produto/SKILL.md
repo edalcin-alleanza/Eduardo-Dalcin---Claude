@@ -83,7 +83,7 @@ Mostre: custo, preço sugerido, markup resultante, faixa e as referências. **O 
 ## Passo a passo
 
 1. **Dados** – confirme que tem: foto, fornecedor, custo. Se faltar algo, pergunte (o código da peça no fornecedor é opcional, mas peça se o usuário costuma informar — vem em notas/etiquetas tipo `BRZ14610001`).
-2. **Foto** – olhe a imagem: tipo da peça, forma, cor, acabamento (esmaltado, perolado, cravejado), pedras, banho (dourado/prateado). Com várias peças, numere e associe cada foto a uma peça e confirme com o usuário.
+2. **Foto** – serve só para sugerir o nome: **não cadastre foto no Bling** (as fotos ficam só na Shoppub, pela skill shoppub-lancamento). Olhe a imagem: tipo da peça, forma, cor, acabamento (esmaltado, perolado, cravejado), pedras, banho (dourado/prateado). Com várias peças, numere e associe cada foto a uma peça e confirme com o usuário.
 3. **Proposta** – monte uma tabela por peça com: nome sugerido (+ alternativas), categoria, custo, preço sugerido (markup e referências), fornecedor, NCM, dimensões, código previsto. **Espere a aprovação** (o usuário pode trocar nome, preço ou NCM).
 4. **Código** – liste os últimos produtos incluídos (`criterio: "1"`, `limite: 5`, `fields: ["codigo"]`) e use o maior código numérico + 1 (ex.: `16306307506` → `16306307507`). Em lote, siga a sequência. Antes de gravar, confirme que o código não existe (`codigos: [...]`, `criterio: "5"`).
 5. **Criar produto** – ferramenta de criar produto do Bling, um por peça:
@@ -116,13 +116,13 @@ Mostre: custo, preço sugerido, markup resultante, faixa e as referências. **O 
    ```
 7. **Conferir** – releia o produto pelo ID e confira nome, código, preço, NCM, dimensões, categoria e fornecedor/custo. Se algo divergir, avise (não há ferramenta de edição completa; para ajustes pontuais use a de atualização parcial de produto).
 8. **Resumo** – tabela por peça: ID, código (SKU), nome, preço, custo, markup, fornecedor, NCM. Lembre que:
-   - **fotos não sobem por aqui** (o Bling só aceita imagem por URL); suba pelo painel do Bling ou pela Shoppub;
    - o **estoque** entra pela compra/nota de entrada, não neste cadastro;
-   - para os ajustes de lançamento na loja (fotos, SEO, categorias, descrição), use a skill **shoppub-lancamento** com os SKUs criados.
+   - o próximo passo é o lançamento na loja (fotos, SEO, categorias, descrição) com a skill **shoppub-lancamento**, usando os SKUs criados.
 
 ## Regras
 
 - Nada é gravado antes de o usuário aprovar nome e preço.
+- Não envie imagens (`midia`) ao Bling: foto é só na Shoppub.
 - NCM diferente só quando o usuário disser explicitamente (vale só para aquele cadastro).
 - Variações (mesma peça em tamanhos) e conjuntos com composição: pergunte antes; esta skill cobre produto simples.
 - Não exponha nomes internos de ferramentas ao usuário; fale em "cadastro no Bling", "vínculo do fornecedor" etc.

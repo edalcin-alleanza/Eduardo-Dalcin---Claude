@@ -13,3 +13,4 @@
 - Fotos still (00) feitas a partir da foto em grupo (colar refeito com a corrente reta, estilo expositor) e fotos usando (01) salvas em `fotos/`.
 - Entrada de estoque de 1 unidade de cada peça (507, 508, 509) no depósito "Estoque geral Joy", a custo zero (peças ganhas).
 - Só o colar (507) chegou à Shoppub pela integração; bracelete (508) e brinco (509), criados em paralelo no Bling, não chegaram. Foram criados direto na Shoppub com o mesmo SKU (IDs 43200 e 43201). Skill do Bling ajustada: criar um produto por vez e conferir a chegada na Shoppub.
+- Lançamento na Shoppub das 3 peças: preços (de/por/atacado = Bling), SEO title/meta description, categorias (tipo + LANÇAMENTOS) e fotos 00/01 gravados. Fotos do colar subiram com nome fora do padrão (`filejpegname…`); o formato certo do envio é `data:image/-<slug>-<nn>.jpg;base64,…` (gera `file-<slug>-<nn>.jpg`). Palavras-chave e descrições (`projetos/lancamentos/`) aguardando aprovação.
